@@ -1,10 +1,9 @@
 # LOSTUNP
 UTS analisis dan desain perangkat lunak
-1. Fadil Ikhwan (24343088)
-2. Fauziano Silva Dwinanta (24343115)
-3. findia permata (24343104)
-4. Afifah Amatullah (24343111)
-5. Ibnu Al Fatori (24343056)
+1. Fauziano Silva Dwinanta (24343115)
+2. findia permata (24343104)
+3. Afifah Amatullah (24343111)
+4. Ibnu Al Fatori (24343056)
    
 
 LOSTUNP: Solusi Cerdas Barang Hilang dan Ditemukan di Kampus UNP
